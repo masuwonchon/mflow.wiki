@@ -37,7 +37,7 @@ h3. Install Layout
 
 h3. Working with Mflow
 
-h4. Settings
+#1 Settings
 
 |_. options |_. description |
 |!https://github.com/masuwonchon/mflow/blob/master/doc/settins.png!| _Zoom_
@@ -58,16 +58,14 @@ Auto refresh was updated after 300 seconds.
 _Filters_
 Mflow provide filters, Aggregation, flow and geo location. Aggregation is aggregation filter. 
 You can select source IP, source port, destination IP, destination port, and protocols. 
-Flow is flow detail filter.  Geo is geo location filter.
- 
-_Filter Syntax_
-The filter syntax is similar to the well-known pcap library used by tcpdump. 
-The filter can span several lines. 
-Anything after a '#' is treated as a comment and ignored to the end of the line. 
-There is virtually no limit in length of the filter expression. 
-All keywords are case independent, unless otherwise noted. |
+Flow is flow detail filter.  Geo is geo location filter. |
 
-h4. Markers, Lines, Map
+bq. Filter Syntax
+The filter syntax is similar to the well-known pcap library used by tcpdump. 
+The filter can span several lines. Anything after a '#' is treated as a comment and ignored to the end of the line. 
+There is virtually no limit in length of the filter expression. All keywords are case independent, unless otherwise noted. 
+
+#3 Markers, Lines, Map
 
 * Markers
 
