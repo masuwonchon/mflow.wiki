@@ -7,12 +7,12 @@ Mflow support this:
 * Update C&C IP through the OTX(alienvalut.inc, Opensource) and Display netflow with C&C.
 
 ## 2. Prerequisites:
-PHP and Perl: 
+* PHP and Perl: 
 Nfsen is written in PHP and Perl and should run on any *NIX system. At least Perl 5.6.0 and PHP > 7.0 is required including the Socket and Perl regex extension.
-Perl Modules: Mflow requires the following Perl Modules: 
-php-curl, php-mbstring, php-sqlite3, php-xml, php7.0-cli >= 1:7.0.
+* Perl Module * s:
+Mflow requires the following Perl Modules: php-curl, php-mbstring, php-sqlite3, php-xml, php7.0-cli >= 1:7.0.
 RRD tools All netflow graphs in nfsen require RRD. At least the RRDs Perl Module is required. You will find all about RRD here.
-Nfdump tools 
+* Nfdump too s:
 The nfdump tools are the backend tools for nfsen and will collect and process the netflow data. Make sure, that you have version 1.5.8 installed. Don't try any version < 1.5.5, or the profiles will not work. You can download nfdump from sourceforge nfdump.sourceforge.net.
 
 ## 3. Installing Mflow
@@ -25,7 +25,7 @@ Figure #1
 
 ## 5. Working with Mflow
 ### A. Settings
-Zoom: 
+1. Zoom: 
 This selection is current zoom level.  Mflow provided four level (country, City, Region, Host) zooms are also clickable, so that you can zoom in or out to a particular zoom level directly.
 Sources: 
 This is data source that was generated netflow. It was auto detected that was set by nfsen. There are two kind of options, Live TonN show you real time netflow data, another one show you between start date and end date that was set by user.
