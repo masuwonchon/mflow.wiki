@@ -1,9 +1,10 @@
 ## 1. What is Mflow?
-Mflow is a graphical netflow visualization application based front end with the nfdump, nfsen tools. Mflow support this:
-Display your netflow data: Flows, Packets and Bytes using nfsen.
-Easily navigate netflow data through the google maps.
-Process the netflow data within the specified time span.
-Update C&C IP through the OTX(alienvalut.inc, Opensource) and Display netflow with C&C.
+Mflow is a graphical netflow visualization application based front end with the nfdump, nfsen tools. 
+Mflow support this:
+* Display your netflow data: Flows, Packets and Bytes using nfsen.
+* Easily navigate netflow data through the google maps.
+* Process the netflow data within the specified time span.
+* Update C&C IP through the OTX(alienvalut.inc, Opensource) and Display netflow with C&C.
 
 ## 2. Prerequisites:
 PHP and Perl: 
