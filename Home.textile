@@ -41,8 +41,7 @@ h3. Working with Mflow
 
 |_. options |_. description |
 |!https://github.com/masuwonchon/mflow/blob/master/doc/settins.png!| _Zoom_
-This selection is current zoom level. Mflow provided four level (country, City, Region, Host) 
-zooms are also clickable, so that you can zoom in or out to a particular zoom level directly.
+This selection is current zoom level. Mflow provided four level (country, City, Region, Host) zooms are also clickable, so that you can zoom in or out to a particular zoom level directly.
  
 _Sources_
 This is data source that was generated netflow. It was auto detected that was set by nfsen. There are two kind of options, Live TonN show you real time netflow data, another one show you between start date and end date that was set by user.
@@ -51,8 +50,7 @@ _Units_
 This is unit set parameters. Netflow was generated parsing the packet header data, so Mflow can calculate flow or packet count and total data size that has accrued data and flows. Limit value was operated KNN algorithms that was latest flows. Auto refresh was updated after 300 seconds.
  
 _Filters_
-Mflow provide filters, Aggregation, flow and geo location. Aggregation is aggregation filter. 
-You can select source IP, source port, destination IP, destination port, and protocols. 
+Mflow provide filters, Aggregation, flow and geo location. Aggregation is aggregation filter. You can select source IP, source port, destination IP, destination port, and protocols. 
 Flow is flow detail filter.  Geo is geo location filter. |
 
 bq. Filter Syntax
