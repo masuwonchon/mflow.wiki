@@ -76,9 +76,9 @@ All keywords are case independent, unless otherwise noted.
 * Markers
 
 |_. ICON |_. Name |_. description |
-|!https://github.com/masuwonchon/mflow/blob/master/application/mflow/img/small_darkgreen.png!| Source | - |
-|!https://github.com/masuwonchon/mflow/blob/master/application/mflow/img/small_darkred.png!| Destination | - |
-|!https://github.com/masuwonchon/mflow/blob/master/application/mflow/img/small_cnc.png!| C&C | - |
+|!https://github.com/masuwonchon/mflow/blob/master/application/mflow/img/small_darkgreen.png!| Source | This is source markers. |
+|!https://github.com/masuwonchon/mflow/blob/master/application/mflow/img/small_darkred.png!| Destination | This is destination markers. |
+|!https://github.com/masuwonchon/mflow/blob/master/application/mflow/img/small_cnc.png!| C&C | This is C&C server makers  |
 
 * Lines
 Lines represent a flow between two markers and show information about that flow, like the geographical information of the markers, the exchanged amount of packets, bytes and flow. It represent color spread spectrum between green and red, red is bigger or higher more than green. The statistical summary can be switched between the total sum, or the rate values per second. The scaling factors for K, M and G are 1000.
