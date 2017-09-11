@@ -45,12 +45,10 @@ This selection is current zoom level. Mflow provided four level (country, City, 
 zooms are also clickable, so that you can zoom in or out to a particular zoom level directly.
  
 _Sources_
-This is data source that was generated netflow. It was auto detected that was set by nfsen. 
-There are two kind of options, Live TonN show you real time netflow data, another one show you between start date and end date that was set by user.
+This is data source that was generated netflow. It was auto detected that was set by nfsen. There are two kind of options, Live TonN show you real time netflow data, another one show you between start date and end date that was set by user.
  
 _Units_
-This is unit set parameters. Netflow was generated parsing the packet header data, so Mflow can calculate flow or packet count and total data size that has accrued data and flows. 
-Limit value was operated KNN algorithms that was latest flows. Auto refresh was updated after 300 seconds.
+This is unit set parameters. Netflow was generated parsing the packet header data, so Mflow can calculate flow or packet count and total data size that has accrued data and flows. Limit value was operated KNN algorithms that was latest flows. Auto refresh was updated after 300 seconds.
  
 _Filters_
 Mflow provide filters, Aggregation, flow and geo location. Aggregation is aggregation filter. 
