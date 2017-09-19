@@ -29,11 +29,12 @@ h3. Install Mflow
 * Install options 
 
 |_. options |_. description |_. example |
-| -h | Install application only | - |
-| -a | Install plugin only | ./install.sh -a |
-| -n | Install nfsen | - |
-| -f | Install nfdump | - |
-| -apnf | Install Full package | ./install.sh -apnf |
+| -h | help | - |
+| -a | Install application only | ./install.sh -a |
+| -p | Install plugin only | ./install.sh -p |
+| -d | Install nfdump only | ./install.sh -d |
+| -s | Install nfsen only | ./install.sh -s |
+| -apns | Install Full package | ./install.sh -apns |
 
 h3. Install Layout
 
