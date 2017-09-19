@@ -32,7 +32,6 @@ h3. Install Mflow
 | -h | help | - |
 | -a | Install application only | ./install.sh -a |
 | -p | Install plugin only | ./install.sh -p |
-| -d | Install nfdump only | ./install.sh -d |
 | -s | Install nfsen only | ./install.sh -s |
 | -apns | Install Full package | ./install.sh -apns |
 
